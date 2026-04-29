@@ -1,0 +1,6 @@
+# Istruzioni per avviare l'applicazione
+
+1. Installare i moduli per il server e il client attraverso: npm install
+2. Installare il database MongoDB https://www.mongodb.com/try/download/community
+3. Avviare il client attraverso: serve -s build
+4. Avviare il server attraverso: npm start

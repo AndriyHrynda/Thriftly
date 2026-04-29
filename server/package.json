@@ -1,0 +1,30 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^23.7.1",
+    "lighthouse": "^12.2.1",
+    "open": "^10.1.0",
+    "chrome-launcher": "^1.1.2",
+    "express": "^4.21.1",
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.4-lts.1",
+    "mongoose": "^8.8.1",
+    "multer-gridfs-storage": "^5.0.2",
+    "connect-mongo": "^3.2.0",
+    "mongodb": "^6.10.0",
+    "sharp": "^0.33.5"
+  }
+}
